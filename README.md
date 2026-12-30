@@ -47,7 +47,7 @@ The component clears the fragment and only posts after the visitor chooses Confi
 
 Use the issuer and subject as the account key. Recheck access on every private request. Never trust an ID sent by a browser or chat. Your app enforces its own permissions and clears any separate local login state on logout. Avoid storing unrelated login state in the SDK session. Express rotates the entire session. Access expires after one hour. On a logout network error local credentials are cleared but remote access can persist until expiry.
 
-Creating a recovery code requires a fresh SMS and replaces the old code. Anyone with the saved code and a new verified mobile can transfer the account. Keep the code private. Without the old SIM or a saved code, self-service recovery is unavailable. No email recovery, transfer delay or security notifications are included. SMS-only login remains vulnerable to reassigned numbers. Test with a sandbox SMS provider before rollout.
+Creating a recovery code requires a fresh SMS and replaces the old code. Anyone with the saved code and a new verified mobile can transfer the account. Keep the code private. Without the old SIM or a saved code, self-service recovery is unavailable. No email recovery, transfer delay or security notifications are included. SMS-only login remains vulnerable to reassigned numbers. Test the flow in a sandbox before rollout.
 
 A successful transfer preserves the subject and revokes existing grants, chat tickets and the backup code. CRM links follow the newly verified number. Existing contacts, histories and marketing preferences stay separate. Review the old CRM contact under your business's retention and messaging policies. No third-party records are migrated automatically.
 
